@@ -1,19 +1,18 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.31
+## Latest owner-test update: 0.15.32
 
-# Worship Studio 0.15.31
+# Worship Studio 0.15.32
 
 OWNER PRERELEASE - no activation, not for commercial use.
 Presentation improvements
-- Includes the modular stage, choir, pastor, routing, automation, recovery and remote features from 0.15.30.
-Update and release improvements
-- Adds a dark graphical install and restart window using the existing signed updater, with real completion or failure status.
-- Publisher workflow updates and verifies both repositories by default. No Setup.exe rebuild.
+- Refreshes the splash version line and startup progress percentage, retaining the large church logo and minimizable window.
+- Readiness and diagnostics now identify the running executable and signed installation receipt version.
 Bug fixes
-- Preserve signed manifests, existing rollback, UAC and live-output safety checks. Windows graphical acceptance remains required.
+- Falls back to the bundled logo if a saved church logo cannot be decoded; caches splash logo scaling.
+- Adds targeted regression coverage for startup identity and carries forward the earlier professional tools, navigation, Solo, overlay and update handoff.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.31) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.32) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
