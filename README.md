@@ -1,13 +1,13 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.44
+## Latest owner-test update: 0.15.46
 
-# Worship Studio 0.15.44
+# Worship Studio 0.15.46
 
 OWNER PRERELEASE - no activation, not for commercial use.
-Broadcast Center adds optional docked/floating controls and a confirmed media countdown. Safe default is control only; opt-in idle screenshots are capped at 2 fps and suspended during active, unknown or stale output status. No automatic camera fallback or retry. Explicit OBS stream and recording commands require fresh status and confirmation. Manual/external mode makes no broadcast commands. F7 deliberately re-evaluates missing monitors; automatic display loss remains fail-closed. Existing wheel, layout and rollback preserved. Bounded metadata-read retries, disconnected-socket guards and atomic startup diagnostic lock recovery. Interpreter launches are explicitly unverified. Owner QA and OBS crash-log investigation remain required.
+Experimental isolated Windows window capture using Qt Multimedia WinRT; select an existing Program monitor explicitly. 15/30/60 fps delivery targets and adaptive throttling, one bounded local IPC frame in flight, no automatic restart; no virtual camera. Live/unknown external capture requires explicit permission; OBS unknown/stale/transition states block capture. Idle screenshots remain capped at 2 fps. Dock/focus restoration and normal tooltip font included. Actual native capture, GPU load and broadcast endurance require owner testing. No new installer.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.44) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.46) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
