@@ -1,13 +1,13 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.49
+## Latest owner-test update: 0.15.50
 
-# Worship Studio 0.15.49
+# Worship Studio 0.15.50
 
 OWNER PRERELEASE - no activation, not for commercial use.
-Bible tab is now Bible Search (words, phrases, Strong's numbers, Recent / Favorites, Bible choice); references go in the quick verse bar (Ctrl+G), which now has a + button that adds the passage to the service list. Focus on the service list keeps the slim icon strip (one click opens a tool) and fades instead of jumping; the menu button only when the window is too narrow. The window can be about 1100 px wide again (was 1180 with the strip showing; a few px more with wider fonts). Preferences: 18 planned options that did nothing are hidden (values kept), the empty Streams page is gone, the shared-background box stays only in the Background tab, the splash screen option moved to Church, the OBS status option moved to Streaming Preview, and experimental capture, always-on-top and the eight scene names show only when they apply.
+Status lights: OBS, Remote and Stage are green only when something is really connected (OBS WebSocket or an OBS browser source reading the page, a phone remote, an open stage display); a hollow light means switched on and waiting, grey means off. Backgrounds: a picture chosen for lyrics in the Background tab becomes the default for all song items, the song editor and new songs; a song's own Song background still wins, and the Use general button is replaced by Remove custom background, shown only when one is set. Sermon outline: one clear toolbar, Split at headings only when there are headings, a larger slide preview, a short help line and correct word counts. Focus strip: the area beside the icon strip is repainted after it narrows.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.49) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.50) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
