@@ -1,13 +1,13 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.53
+## Latest owner-test update: 0.15.55
 
-# Worship Studio 0.15.53
+# Worship Studio 0.15.55
 
 OWNER PRERELEASE - no activation, not for commercial use.
-New: a User Manual inside Worship Studio (Help > User Manual, or F1) with a search box. The computer and projector stay awake while the output is on, or while OBS streams or records (Preferences can turn it off). Phone remote: send the operator a message with one tap (Repeat the chorus, Next song ...) or typed; it appears in a yellow bar on the operator window only, and the phone shows when it was seen. An optional chime is off by default. Phone remote: Hide words keeps the background and Show words brings the words back (Background, F11, on the computer). Includes 0.15.52: faster start, automatic reopening and Resume Live after a crash, a countdown you can adjust while it is live, the smoother Wheel with a winner card, and Word study slides.
+New: Worship Studio moves the slides of a live PowerPoint. While a PowerPoint is on the screen, buttons under the screen buttons show Previous slide, Next slide, Go to slide and End show, with the slide number. Page Down, Page Up, Space and the phone remote move it too. Animations and videos stay, because Microsoft PowerPoint still plays the file. When the show ends, the screen goes to black. Without Microsoft PowerPoint, or in Practice Mode, the file is opened as before. Includes 0.15.54: no colour gradients behind the words, and ready-made sermon outlines.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.53) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.55) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
