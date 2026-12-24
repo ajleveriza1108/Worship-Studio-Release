@@ -1,32 +1,29 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.61
+## Latest owner-test update: 0.15.62
 
-# Worship Studio 0.15.61
+# Worship Studio 0.15.62
 
 OWNER PRERELEASE - no activation, not for commercial use.
 Presentation improvements
-- Speaker's page: on a tablet the speaker opens the Bible, writes notes and shows them by himself: Verse, Notes or Black.
-- References in the notes become links. Highlight, circle or underline any word. Two Bibles side by side.
-- Notes stand on dark colours, the wallpaper or a picture you click, never on white.
-- One click on a picture makes it the background. Default for Lyrics, Verses or Both. Previous brings the last one back.
-- Verse numbers are blue (#1976FF). You can change the colour.
+- Backgrounds: "Apply to" Verse, Lyrics or Both. A picture is used exactly where the marked button says, and nowhere else.
+- Click a picture and then press Verse: only the verses have it, and the lyrics have again what they had before.
+- A verse is selected: Verse is marked by itself. A song is selected: Lyrics.
+- The same three buttons in Preferences (Songs and Bibles > Theming) and in the window beside Full screen.
+- After every click the line at the bottom says for whom the background is.
 
 Live presentation fixes
-- What you show on the computer always takes the screen. "Ask me first" lets you approve every new verse or page.
-- End message returns to the wallpaper. The notes are saved in the service file.
-- Livestream, Lower Third: the line the speaker is at, in letters that can be read.
+- Speaker's page: the boxes for book, chapter and Bible look the same on iPad, iPhone and Android.
+- OBS: with "Automatically switch OBS scenes" ticked, the speaker's verses and F4 bring their scene at once.
 
 Bug fixes
-- Check for Updates always opens its window and says what it is waiting for.
-- A closed vMix no longer fills the log file.
+- A background chosen for a verse was used for the lyrics too, and the other way round. Both keep the look they have now, and from then on each has its own.
 
 Update and release improvements
-- An update never cuts off music, a video or a preaching speaker.
-- User Manual (F1): new chapter for the speaker's page. Help > What's New shows every version.
+- User Manual (F1): the chapter about looks is up to date. Help > What's New shows every version.
 - Includes everything from earlier versions, also when you skipped some.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.61) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.62) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
