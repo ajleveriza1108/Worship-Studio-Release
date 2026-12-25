@@ -1,29 +1,32 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.62
+## Latest owner-test update: 0.15.63
 
-# Worship Studio 0.15.62
+# Worship Studio 0.15.63
 
 OWNER PRERELEASE - no activation, not for commercial use.
 Presentation improvements
-- Backgrounds: "Apply to" Verse, Lyrics or Both. A picture is used exactly where the marked button says, and nowhere else.
-- Click a picture and then press Verse: only the verses have it, and the lyrics have again what they had before.
-- A verse is selected: Verse is marked by itself. A song is selected: Lyrics.
-- The same three buttons in Preferences (Songs and Bibles > Theming) and in the window beside Full screen.
-- After every click the line at the bottom says for whom the background is.
+- Speed: a closed window leaves the memory. Editing many songs no longer slows the program down.
+- Song editor: bold, size and colour work at once after a visit to the Text Editor.
 
 Live presentation fixes
-- Speaker's page: the boxes for book, chapter and Bible look the same on iPad, iPhone and Android.
-- OBS: with "Automatically switch OBS scenes" ticked, the speaker's verses and F4 bring their scene at once.
+- Speaker name and alert: when their time is over, only the banner fades out. The screen no longer turns black by itself; Black (F9) does.
+- Projector: after a loose cable, or when it was switched off and on, the live display comes back by itself, with the words of that moment.
+- What you had hidden with F7 stays hidden, and nothing jumps onto the screen of the operator.
+- The live display fills a projector that changes its resolution.
+- The words no longer stand still after Select Screen or Practice Mode.
 
 Bug fixes
-- A background chosen for a verse was used for the lyrics too, and the other way round. Both keep the look they have now, and from then on each has its own.
+- A wrong or damaged file (settings, Strong's dictionary) no longer keeps the program from starting.
+- Strong's dictionary: a wrong file is refused with a clear message.
+- Bible Browser: a double-click sends a verse once, not twice.
+- Pictures: a double-click on a folder, and letters in the text-size box, no longer write errors into the log.
 
 Update and release improvements
-- User Manual (F1): the chapter about looks is up to date. Help > What's New shows every version.
+- The User Manual (F1) is up to date. Help > What's New shows every version.
 - Includes everything from earlier versions, also when you skipped some.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.62) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.63) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
