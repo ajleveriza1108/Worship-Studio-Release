@@ -1,27 +1,28 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.68
+## Latest owner-test update: 0.15.69
 
-# Worship Studio 0.15.68
+# Worship Studio 0.15.69
 
 OWNER PRERELEASE - no activation, not for commercial use.
 Presentation improvements
-- Show Screen on the speaker's page shows the verse or notes that he chose last, not the song that was Live before.
-- His words are ready before the display opens, so nobody sees the old song for a moment.
+- The speaker's page has Show Verse / Hide Verse and Show Notes / Hide Notes, beside Show Screen / Hide Screen.
+- Hide Verse and Hide Notes bring the wallpaper back, or black, as chosen in Preferences.
 
 Live presentation fixes
-- The speaker shows and hides the screen himself. Show Screen and Hide Screen work at once, without a question to the operator.
-- This is also so with "Ask me first". There a new verse or page still waits for you; the screen itself does not.
-- F7 on the computer works as before, and the operator can take the screen at any time.
+- The speaker shows and hides everything himself. The operator is never asked.
+- Show Verse and Show Notes also switch the live display on (F7) when it is off, also while OBS is connected.
+- Opening a verse does not push away a song that people see. The tap on Show Verse does.
+- "Ask me first" is now "Only with Show": what the speaker opens is seen when he taps Show.
 
 Bug fixes
-- Show Screen no longer waits when a song is still Live, or when the operator had taken the screen.
-- Hide Screen no longer refuses when something of the operator is on the screen.
+- Show Screen on the phone now always switches F7 on, also after a name or the timer had opened the display.
+- The phones show the real state of the live display, also when its window was minimised.
 
 Update and release improvements
 - The User Manual (F1) is up to date. Everything from earlier versions is included, also when you skipped some.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.68) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.69) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
