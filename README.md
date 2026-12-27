@@ -1,28 +1,28 @@
 # Worship Studio Releases
 
 <!-- WS-RELEASE-NOTES:BEGIN -->
-## Latest owner-test update: 0.15.69
+## Latest owner-test update: 0.15.70
 
-# Worship Studio 0.15.69
+# Worship Studio 0.15.70
 
 OWNER PRERELEASE - no activation, not for commercial use.
 Presentation improvements
-- The speaker's page has Show Verse / Hide Verse and Show Notes / Hide Notes, beside Show Screen / Hide Screen.
-- Hide Verse and Hide Notes bring the wallpaper back, or black, as chosen in Preferences.
+- The phone remote, the speaker's page and the stage display stay within reach during the whole service.
+- Both windows with the QR code have a new button, Reconnect. Connected devices stay connected.
 
 Live presentation fixes
-- The speaker shows and hides everything himself. The operator is never asked.
-- Show Verse and Show Notes also switch the live display on (F7) when it is off, also while OBS is connected.
-- Opening a verse does not push away a song that people see. The tap on Show Verse does.
-- "Ask me first" is now "Only with Show": what the speaker opens is seen when he taps Show.
+- Worship Studio looks every few seconds whether its phone pages answer, and starts them again when they do not.
+- After the computer slept or changed its Wi-Fi, the connection starts anew by itself.
+- A QR code window that is open shows the new address and code when the network address changes.
 
 Bug fixes
-- Show Screen on the phone now always switches F7 on, also after a name or the timer had opened the display.
-- The phones show the real state of the live display, also when its window was minimised.
+- Phones could not connect until Worship Studio was closed and opened again, although the address was right.
+- When port 8765 was busy at the start, Worship Studio now returns to it as soon as it is free.
 
 Update and release improvements
+- Each repair is written in the log with its reason, so that a problem can be found later.
 - The User Manual (F1) is up to date. Everything from earlier versions is included, also when you skipped some.
 
-[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.69) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
+[View this release](https://github.com/ajleveriza1108/Worship-Studio-Release/releases/tag/owner-test-v0.15.70) | [Release history](https://github.com/ajleveriza1108/Worship-Studio-Release/releases)
 
 <!-- WS-RELEASE-NOTES:END -->
